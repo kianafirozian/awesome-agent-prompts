@@ -57,6 +57,6 @@ For a different task, paste the link to any prompt below and name the part of yo
 
 ### CI, deployment and monitoring
 
-- [Faster CI](theo%27s%20enhance%20code%20base/10-faster-ci.txt) · Theo #10
+- [Faster CI](theo%27s%20enhance%20code%20base/10-faster-ci.txt) · Theo #10 · [Prompt without heading](https://github.com/kianafirozian/awesome-agent-prompts/blob/main/theo%27s%20enhance%20code%20base/10-faster-ci.txt#L3-L15)
 - [Rolling releases and rollback](marko/04-deploy-safety.txt) · Marko #04
 - [Failures that escape detection](marko/05-silent-failures.txt) · Marko #05
