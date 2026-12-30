@@ -1,4 +1,4 @@
-:HL["/awesome-agent-prompts/_next/static/css/021158c3013739fa.css","style"]
+:HL["/awesome-agent-prompts/_next/static/css/c3431164a43c3b62.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"c4gv5Qn0B9ZXe7TYthpeS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QrL0xDxmH3-KhqvYhgd3i","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
