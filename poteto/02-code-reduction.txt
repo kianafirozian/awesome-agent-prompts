@@ -1,0 +1,1 @@
+delete half the codebase without breaking anything

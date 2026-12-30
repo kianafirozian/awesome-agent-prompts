@@ -1,5 +1,7 @@
 # Awesome Agent Prompts
 
+[Theo’s codebase prompts](theo%27s%20enhance%20code%20base/) · [Lauren’s challenges](poteto/)
+
 ## [Theo’s enhance code base](theo%27s%20enhance%20code%20base/)
 
 Ten coding prompts from [@theo](https://x.com/theo/status/2136193752117252340) for profiling, testing, maintenance, and CI. Open your project in a coding agent and paste one of the requests below.
@@ -30,3 +32,12 @@ Run this audit on my current project. Give me the findings with file paths and l
 | 08 | [Issue and PR triage](theo%27s%20enhance%20code%20base/08-issue-and-pr-triage.txt) | [@theo](https://x.com/theo/status/2136193765660610755) |
 | 09 | [Test suite cleanup](theo%27s%20enhance%20code%20base/09-test-suite-cleanup.txt) | [@theo](https://x.com/theo/status/2136193767246094538) |
 | 10 | [Faster CI](theo%27s%20enhance%20code%20base/10-faster-ci.txt) | [@theo](https://x.com/theo/status/2136193768747589704) |
+
+## [Your prompts should feel a little delusional](poteto/)
+
+Four challenges from [lauren (@poteto)](https://x.com/poteto) covering speed, code reduction, property testing, and implicit invariants.
+
+```text
+Read https://raw.githubusercontent.com/kianafirozian/awesome-agent-prompts/main/poteto/README.md
+Apply challenge #03 to my current project. Start with one bug fix from the Git history and show how the property test catches the original bug.
+```
