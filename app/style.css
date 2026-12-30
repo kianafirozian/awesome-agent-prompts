@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f3;color:#17251e;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+nav,main{width:min(1140px,92%);margin:auto}
+header{border-bottom:1px solid #dfe4dc;background:white}
+nav,nav strong,.by,footer,.tools,#authors{display:flex;align-items:center;gap:12px}
+nav,footer{justify-content:space-between}
+nav{height:74px;font-size:15px}
+b{display:grid;place-items:center;background:#c9f793;border-radius:10px;width:36px;height:36px;font:700 16px monospace}
+a{color:inherit;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+main{padding:52px 0}
+h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.055em;line-height:1.1;margin:0}
+h1 span{color:#459450}
+p,small,#count,#credit{color:#56665d}
+p{margin:10px 0 30px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d6ddd4;border-radius:10px;padding:12px 16px}
+input{flex:1;min-width:0}
+button,select{cursor:pointer}
+button:hover{background:#edf5e6}
+#authors{flex-wrap:wrap;margin:18px 0 30px;gap:8px}
+#authors button{border-radius:24px;padding:7px 14px;font-size:14px}
+button[aria-pressed=true],.copy:hover{background:#183c30;color:white}
+#count{font:13px monospace;margin:16px 0}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+article,dialog{background:white;border-radius:18px;border:1px solid #dfe5dd;padding:24px}
+article{position:relative;display:flex;flex-direction:column;transition:.18s}
+article:hover{border-color:#86ad94;box-shadow:0 6px 20px #2343320c}
+.by{font-size:14px;line-height:1.3}
+.by b{border-radius:50%;background:#dfdafe}
+small{display:block;font-size:12px}
+h2{font-size:21px;letter-spacing:-.035em;line-height:1.22;margin:22px 0 10px}
+h2 button{background:none!important;border:none;padding:0;text-align:left;letter-spacing:inherit}
+h2 button:after{content:"";position:absolute;inset:0}
+article p{font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 24px}
+footer{margin-top:auto;border-top:1px solid #edf0ea;padding-top:16px;font-size:14px}
+.copy{position:relative;background:#d7f8af;border:none;font-weight:600;padding:8px 16px;white-space:nowrap}
+dialog{width:min(680px,94%);color:inherit;max-height:90dvh}
+dialog::backdrop{background:#10241db0}
+.close{float:right;padding:0 10px;font-size:23px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:48dvh;font-size:15px;line-height:1.65;font-family:inherit;background:#f6f7f3;border-radius:10px;padding:18px}
+@media(max-width:620px){.tools{display:grid;grid-template-columns:100%}main{padding:32px 0}nav{font-size:13px}article,dialog{padding:18px}#authors button{font-size:13px;padding:6px 10px}}
+
+article{min-width:0;overflow-wrap:anywhere}body:has(dialog[open]){overflow:hidden}
