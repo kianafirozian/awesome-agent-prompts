@@ -1,5 +1,5 @@
 export default {
   output: 'export',
-  basePath: process.env.NODE_ENV === 'production' ? '/awesome-agent-prompts' : '',
+  basePath: process.env.GITHUB_PAGES === 'true' ? '/awesome-agent-prompts' : '',
   devIndicators: false
 }

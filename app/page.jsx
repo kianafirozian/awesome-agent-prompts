@@ -1,24 +1,34 @@
-import {readFileSync} from 'node:fs'
-import Library from './library'
+import { readFileSync } from "node:fs";
+import Library from "./library";
 
 const authors = {
-  Theo: ['Theo', '@theo', '#dfdafe'],
-  Lauren: ['Lauren', '@poteto', '#ffdcbf'],
-  Marko: ['Marko Marinovic', '@markomarinovic', '#c9ebfc'],
-  Standalone: ['Uncredited', '', '#e5e9e3']
-}
+  Theo: ["Theo", "@theo", "#c8b7ff", 0],
+  Lauren: ["Lauren", "@poteto", "#ffba94", 1],
+  Marko: ["Marko Marinovic", "@markomarinovic", "#9ae1cb", 2],
+  Standalone: ["Uncredited", "", "#dedee5", 3],
+};
 
 export default function Page() {
-  const prompts = []
-  let topic
-  for (const line of readFileSync('README.md', 'utf8').split('\n')) {
-    if (line.startsWith('### ')) topic = line.slice(4)
-    const match = line.match(/^- \[(.+?)\]\((.+?\.txt)\) · (\w+)/)
-    if (!match) continue
-    const [, title, url, key] = match
-    const [author, handle, color] = authors[key]
-    const text = readFileSync(decodeURIComponent(url), 'utf8').trimEnd()
-    prompts.push({title,url,topic,author,handle,color,text,adapted:key === 'Marko'})
+  const prompts = [];
+  let topic;
+  for (const line of readFileSync("README.md", "utf8").split("\n")) {
+    if (line.startsWith("### ")) topic = line.slice(4);
+    const match = line.match(/^- \[(.+?)\]\((.+?\.txt)\) · (\w+)/);
+    if (!match) continue;
+    const [, title, url, key] = match;
+    const [author, handle, color, face] = authors[key];
+    const text = readFileSync(decodeURIComponent(url), "utf8").trimEnd();
+    prompts.push({
+      title,
+      url,
+      topic,
+      author,
+      handle,
+      color,
+      face,
+      text,
+      adapted: key === "Marko",
+    });
   }
-  return <Library prompts={prompts}/>
+  return <Library prompts={prompts} />;
 }

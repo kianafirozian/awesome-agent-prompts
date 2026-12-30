@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-npm run build
+GITHUB_PAGES=true npm run build
 touch out/.nojekyll
 git fetch origin gh-pages
 parent=$(git rev-parse FETCH_HEAD)
