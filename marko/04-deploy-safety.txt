@@ -1,0 +1,3 @@
+Read-only audit. Cite file paths and line numbers. Do not edit files or mutate data.
+
+Review the 20 most recent schema or API changes. Model an hour of mixed versions followed by a rollback. Check lock duration, compatibility with existing clients, schema changes and previously queued messages. Return concrete breakage scenarios and candidate CI checks.

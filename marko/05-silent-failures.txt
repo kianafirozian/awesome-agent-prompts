@@ -1,0 +1,3 @@
+Read-only audit. Cite file paths and line numbers. Do not edit files or mutate data.
+
+Choose the ten most important user journeys and explain your selection. For each, identify a wrong outcome that could look successful. Provide a local or staging reproduction plan, list the telemetry you expect to see, and recommend one actionable signal for each blind spot. Distinguish observed behavior from predictions.

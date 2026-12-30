@@ -1,43 +1,60 @@
 # Awesome Agent Prompts
 
-[Theo’s codebase prompts](theo%27s%20enhance%20code%20base/) · [Lauren’s challenges](poteto/)
+20 coding prompts from three authors. Choose a task below or open an author's collection for instructions and sources.
 
-## [Theo’s enhance code base](theo%27s%20enhance%20code%20base/)
+| Collection | Prompts | Focus |
+|---|---:|---|
+| [Theo](theo%27s%20enhance%20code%20base/) | 10 | Agent workflows and codebase maintenance |
+| [Lauren (@poteto)](poteto/) | 4 | Ambitious engineering challenges |
+| [Marko Marinovic](marko/) | 6 | Read-only reliability audits, adapted from [the originals](https://theo-prompts-3yjpl7.jartifacts.dev/marko) |
 
-Ten coding prompts from [@theo](https://x.com/theo/status/2136193752117252340) for profiling, testing, maintenance, and CI. Open your project in a coding agent and paste one of the requests below.
+## Give your agent a task
 
-### Use the collection
-
-```text
-Read https://raw.githubusercontent.com/kianafirozian/awesome-agent-prompts/main/theo%27s%20enhance%20code%20base/README.md
-Apply the collection to my current project. Start with #02. Implement and test applicable changes locally, respect the review steps, and report measured results. Ask before publishing or merging.
-```
-
-### Try one prompt
+Paste this into your coding agent with the project open.
 
 ```text
-Read https://raw.githubusercontent.com/kianafirozian/awesome-agent-prompts/main/theo%27s%20enhance%20code%20base/06-code-audit.txt
-Run this audit on my current project. Give me the findings with file paths and line numbers. Leave the code unchanged.
+Read https://raw.githubusercontent.com/kianafirozian/awesome-agent-prompts/main/marko/README.md
+Run audit #02 on my current project. Keep it read-only and report any duplicate or lost writes with evidence.
 ```
 
-| # | Prompt | Source |
-|---|---|---|
-| 01 | [Agent history](theo%27s%20enhance%20code%20base/01-agent-history.txt) | [@theo](https://x.com/theo/status/2136193754206015597) |
-| 02 | [Compute bottlenecks](theo%27s%20enhance%20code%20base/02-compute-bottlenecks.txt) | [@theo](https://x.com/theo/status/2136193755938222190) |
-| 03 | [Tool latency](theo%27s%20enhance%20code%20base/03-tool-latency.txt) | [@theo](https://x.com/theo/status/2136193757372686745) |
-| 04 | [Runtime performance](theo%27s%20enhance%20code%20base/04-runtime-performance.txt) | [@theo](https://x.com/theo/status/2136193758953976207) |
-| 05 | [Agent evaluations](theo%27s%20enhance%20code%20base/05-agent-evaluations.txt) | [@theo](https://x.com/theo/status/2136193760891724100) |
-| 06 | [Code audit](theo%27s%20enhance%20code%20base/06-code-audit.txt) | [@theo](https://x.com/theo/status/2136193762397438207) |
-| 07 | [Infrastructure costs](theo%27s%20enhance%20code%20base/07-infrastructure-costs.txt) | [@theo](https://x.com/theo/status/2136193763924226372) |
-| 08 | [Issue and PR triage](theo%27s%20enhance%20code%20base/08-issue-and-pr-triage.txt) | [@theo](https://x.com/theo/status/2136193765660610755) |
-| 09 | [Test suite cleanup](theo%27s%20enhance%20code%20base/09-test-suite-cleanup.txt) | [@theo](https://x.com/theo/status/2136193767246094538) |
-| 10 | [Faster CI](theo%27s%20enhance%20code%20base/10-faster-ci.txt) | [@theo](https://x.com/theo/status/2136193768747589704) |
+For a different task, paste the link to any prompt below and name the part of your project to review.
 
-## [Your prompts should feel a little delusional](poteto/)
+## Browse by topic
 
-Four challenges from [lauren (@poteto)](https://x.com/poteto) covering speed, code reduction, property testing, and implicit invariants.
+### Agent workflows
 
-```text
-Read https://raw.githubusercontent.com/kianafirozian/awesome-agent-prompts/main/poteto/README.md
-Apply challenge #03 to my current project. Start with one bug fix from the Git history and show how the property test catches the original bug.
-```
+- [History retention](theo%27s%20enhance%20code%20base/01-agent-history.txt) · Theo #01
+- [CPU and memory usage](theo%27s%20enhance%20code%20base/02-compute-bottlenecks.txt) · Theo #02
+- [Tool latency](theo%27s%20enhance%20code%20base/03-tool-latency.txt) · Theo #03
+- [Evaluations from past failures](theo%27s%20enhance%20code%20base/05-agent-evaluations.txt) · Theo #05
+
+### Performance and cost
+
+- [Runtime profiling](theo%27s%20enhance%20code%20base/04-runtime-performance.txt) · Theo #04
+- [100× speed challenge](poteto/01-performance.txt) · Lauren #01
+- [Infrastructure costs](theo%27s%20enhance%20code%20base/07-infrastructure-costs.txt) · Theo #07
+
+### Maintenance and triage
+
+- [Redundant code audit](theo%27s%20enhance%20code%20base/06-code-audit.txt) · Theo #06
+- [Code reduction challenge](poteto/02-code-reduction.txt) · Lauren #02
+- [Issues and pull requests](theo%27s%20enhance%20code%20base/08-issue-and-pr-triage.txt) · Theo #08
+
+### Tests and correctness
+
+- [Test suite cleanup](theo%27s%20enhance%20code%20base/09-test-suite-cleanup.txt) · Theo #09
+- [Property tests from past bugs](poteto/03-property-tests.txt) · Lauren #03
+- [Invariant proofs and counterexamples](poteto/04-invariants.txt) · Lauren #04
+- [Invalid state transitions](marko/01-implicit-states.txt) · Marko #01
+
+### Data integrity and recovery
+
+- [Retries and concurrent writes](marko/02-retries-and-races.txt) · Marko #02
+- [Recovery after partial completion](marko/03-half-finished-work.txt) · Marko #03
+- [Conflicting copies of data](marko/06-sources-of-truth.txt) · Marko #06
+
+### CI, deployment and monitoring
+
+- [Faster CI](theo%27s%20enhance%20code%20base/10-faster-ci.txt) · Theo #10
+- [Rolling releases and rollback](marko/04-deploy-safety.txt) · Marko #04
+- [Failures that escape detection](marko/05-silent-failures.txt) · Marko #05

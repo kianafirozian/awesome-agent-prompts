@@ -1,0 +1,3 @@
+Read-only audit. Cite file paths and line numbers. Do not edit files or mutate data.
+
+Trace each lifecycle encoded by flags, optional values, dates or text. Draw the allowed transitions and identify the assumptions behind them. For each rule, name the enforcing constraint, type or function. Show a concrete sequence that reaches a forbidden combination, cite the relevant code and suggest a minimal safeguard.

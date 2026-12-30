@@ -19,3 +19,10 @@ Work on the selected challenge only. Treat the numbers as stretch goals. Preserv
 - **Code reduction** — Identify redundant code and verify callers and tests. Get approval before large deletions.
 - **Property tests** — Derive a property from each past bug. Check that the test catches the original failure and passes on the fix.
 - **Invariants** — State assumptions and provide a proof or a reproducible counterexample. Mark unresolved claims explicitly.
+
+## Example request
+
+```text
+Read https://raw.githubusercontent.com/kianafirozian/awesome-agent-prompts/main/poteto/README.md
+Apply challenge #03 to my current project. Start with one bug fix from the Git history and show how the property test catches the original bug.
+```

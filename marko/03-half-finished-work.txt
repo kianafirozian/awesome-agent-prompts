@@ -1,0 +1,3 @@
+Read-only audit. Cite file paths and line numbers. Do not edit files or mutate data.
+
+Map workflows that cross service boundaries. Imagine a crash after each completed step. Record durable changes, pending effects, detection signals and what a retry would do. Highlight stranded work that requires human intervention or could escape detection entirely.
