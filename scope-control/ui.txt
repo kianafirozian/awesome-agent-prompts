@@ -1,0 +1,1 @@
+remove the 75% of this UI that's agent slop.

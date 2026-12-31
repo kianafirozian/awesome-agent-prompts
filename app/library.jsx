@@ -30,7 +30,7 @@ function Author({ item }) {
   );
 }
 
-export default function Library({ prompts }) {
+export default function Library({ prompts, collections }) {
   const [query, search] = useState("");
   const [author, choose] = useState("");
   const [topic, filter] = useState("");
@@ -64,11 +64,15 @@ export default function Library({ prompts }) {
   }
   const authors = ["", ...new Set(prompts.map((p) => p.author))];
   const topics = [...new Set(prompts.map((p) => p.topic))];
-  const results = prompts.filter(
+  const collection = collections[topic];
+  const candidates = collection
+    ? collection.map((url) => prompts.find((p) => p.url === url))
+    : prompts;
+  const results = candidates.filter(
     (p) =>
       (!onlySaved || saved.includes(p.url)) &&
       (!author || author === p.author) &&
-      (!topic || topic === p.topic) &&
+      (!topic || collection || topic === p.topic) &&
       [p.title, p.author, p.handle, p.topic, p.text]
         .join(" ")
         .toLowerCase()
@@ -153,14 +157,21 @@ export default function Library({ prompts }) {
           <label>
             <SlidersHorizontal />
             <select
-              aria-label="Filter by topic"
+              aria-label="Filter by topic or collection"
               value={topic}
               onChange={(e) => filter(e.target.value)}
             >
               <option value="">All topics</option>
-              {topics.map((t) => (
-                <option key={t}>{t}</option>
-              ))}
+              <optgroup label="Topics">
+                {topics.map((t) => (
+                  <option key={t}>{t}</option>
+                ))}
+              </optgroup>
+              <optgroup label="Collections">
+                {Object.keys(collections).map((name) => (
+                  <option key={name}>{name}</option>
+                ))}
+              </optgroup>
             </select>
           </label>
         </div>

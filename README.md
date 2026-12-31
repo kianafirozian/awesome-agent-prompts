@@ -2,7 +2,7 @@
 
 [Browse the prompt library](https://kianafirozian.github.io/awesome-agent-prompts/)
 
-21 coding prompts. Choose a task below or open an author's collection for instructions and sources.
+26 unique coding prompts. Choose a task below or open an author's collection for instructions and sources.
 
 | Collection | Prompts | Focus |
 |---|---:|---|
@@ -10,6 +10,11 @@
 | [Lauren (@poteto)](poteto/) | 4 | Ambitious engineering challenges |
 | [Marko Marinovic](marko/) | 6 | Read-only reliability audits, adapted from [the originals](https://theo-prompts-3yjpl7.jartifacts.dev/marko) |
 | [Standalone prompts](standalone/) | 1 | Runtime performance |
+
+## Curated lists
+
+- [My favourite prompts](favourite-prompts/) — six prompts, including four shared with Lauren’s collection.
+- [Avoid scope creep](scope-control/) — three prompts for keeping changes focused.
 
 ## Give your agent a task
 
@@ -30,6 +35,7 @@ For a different task, paste the link to any prompt below and name the part of yo
 - [CPU and memory usage](theo%27s%20enhance%20code%20base/02-compute-bottlenecks.txt) · Theo #02
 - [Tool latency](theo%27s%20enhance%20code%20base/03-tool-latency.txt) · Theo #03
 - [Evaluations from past failures](theo%27s%20enhance%20code%20base/05-agent-evaluations.txt) · Theo #05
+- [Markdown handoff for another agent](favourite-prompts/handoff.txt) · Standalone
 
 ### Performance and cost
 
@@ -37,6 +43,16 @@ For a different task, paste the link to any prompt below and name the part of yo
 - [Runtime profiling](theo%27s%20enhance%20code%20base/04-runtime-performance.txt) · Theo #04
 - [100× speed challenge](poteto/01-performance.txt) · Lauren #01
 - [Infrastructure costs](theo%27s%20enhance%20code%20base/07-infrastructure-costs.txt) · Theo #07
+
+### Scope and simplicity
+
+- [Could this be simpler?](favourite-prompts/simpler.txt) · Standalone
+- [Make the minimal patch](scope-control/minimal.txt) · Standalone
+
+### UI and design decisions
+
+- [Remove unnecessary UI](scope-control/ui.txt) · Standalone
+- [Record design decisions and alternatives](scope-control/decisions.txt) · Standalone
 
 ### Maintenance and triage
 

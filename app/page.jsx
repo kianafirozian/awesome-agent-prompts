@@ -1,6 +1,15 @@
 import { readFileSync } from "node:fs";
 import Library from "./library";
 
+import { join } from "node:path";
+
+function readCollection(folder) {
+  const index = readFileSync(join(folder, "README.md"), "utf8");
+  return [...index.matchAll(/\]\(([^)]+\.txt)\)/g)].map(([, file]) =>
+    join(folder, file),
+  );
+}
+
 const authors = {
   Theo: ["Theo", "@theo", "#c8b7ff", 0],
   Lauren: ["Lauren", "@poteto", "#ffba94", 1],
@@ -30,5 +39,9 @@ export default function Page() {
       adapted: key === "Marko",
     });
   }
-  return <Library prompts={prompts} />;
+  const collections = {
+    "My favourite prompts": readCollection("favourite-prompts"),
+    "Avoid scope creep": readCollection("scope-control"),
+  };
+  return <Library prompts={prompts} collections={collections} />;
 }
